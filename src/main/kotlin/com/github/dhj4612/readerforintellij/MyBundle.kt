@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template
+package com.github.dhj4612.readerforintellij
 
 import com.intellij.DynamicBundle
 import org.jetbrains.annotations.NonNls
